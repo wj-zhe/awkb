@@ -3,9 +3,11 @@
 A 36-key split ergonomic keyboard featuring a 5-pin square matrix, an adaptive
 force-sensing resistor (FSR) auto-mouse layer, and a spin-to-scroll trackball.
 
+| Hero View | Exploded View 1 | Exploded View 2 |
+| :---: | :---: | :---: |
+| ![AWKB rev4](docs/rev4/trackball%20close-up.jpeg) | ![Exploded View](docs/rev4/Exploded%20view%20backside.png) | ![Exploded View](docs/rev4/Exploded%20view%20-%20right%20side%20only.png) |
 
-[![AWKB rev4 Demo Video](https://youtu.be/z6FuYG88OkY/hqdefault.jpg)](https://youtu.be/z6FuYG88OkY)
-<!-- [Watch the AWKB rev4 Typing & Spin-Scroll Demo on YouTube](https://youtu.be/z6FuYG88OkY) -->
+[Watch the AWKB rev4 Typing & Spin-Scroll Demo on YouTube](https://youtu.be/z6FuYG88OkY)
 
 ## Highlights
 
@@ -44,13 +46,6 @@ force-sensing resistor (FSR) auto-mouse layer, and a spin-to-scroll trackball.
   - [Trackball & FSR Configuration](firmware/36/rev4/README.md)
   - [Firmware & Gesture Configuration](firmware/36/rev4/keymaps/fsr_trackball)
 
-## Gallery
-
-| Hero View | Exploded View 1 | Exploded View 2 |
-| :---: | :---: | :---: |
-| ![AWKB rev4](docs/rev4/trackball%20close-up.jpeg) | ![Exploded View](docs/rev4/Exploded%20view%20backside.png) | ![Exploded View](docs/rev4/Exploded%20view%20-%20right%20side%20only.png) |
-
-<!-- *(Tip: Drag and drop your typing/spin-scroll `.mp4` demo directly into GitHub's web editor here so it renders as an inline player.)* -->
 
 ## Keymap
 
