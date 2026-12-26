@@ -74,6 +74,9 @@ _autosave-*
 *-save.kicad_pcb
 fp-info-cache
 
+# History files
+*/**/.history
+
 # Netlist files (exported from Eeschema)
 *.net
 
