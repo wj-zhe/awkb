@@ -3,7 +3,9 @@
 A 36-key split ergonomic keyboard featuring a 5-pin square matrix, an adaptive
 force-sensing resistor (FSR) auto-mouse layer, and a spin-to-scroll trackball.
 
-<!-- ![AWKB rev4 Hero](docs/rev4/hero.jpg) -->
+
+[![AWKB rev4 Demo Video](https://youtu.be/z6FuYG88OkY/hqdefault.jpg)](https://youtu.be/z6FuYG88OkY)
+<!-- [Watch the AWKB rev4 Typing & Spin-Scroll Demo on YouTube](https://youtu.be/z6FuYG88OkY) -->
 
 ## Highlights
 
